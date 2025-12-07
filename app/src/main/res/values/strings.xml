@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ex02</string>
+    <string name="main_image_description">Main image displayed in the viewer</string>
+    <string name="button_text_next">Next</string>
+
+    <string name="button_text_prev">Previous</string>
+</resources>
